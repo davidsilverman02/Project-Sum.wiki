@@ -1,3 +1,5 @@
 Welcome to the Project-Sum wiki!
 
-## {padding: 0.5em;border: solid 1px #000;border-color:LightSteelBlue;}. {{fa(gamepad)}} Game Description
+# Game Description
+
+# Meeting Info
